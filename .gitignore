@@ -1,0 +1,15 @@
+# Dependências do Node (muito pesadas para o Git)
+node_modules/
+
+# Builds e artefatos de compilação
+.next/
+out/
+build/
+
+# Arquivos de ambiente local (contém chaves)
+.env*.local
+.env
+
+# Logs e arquivos do sistema
+*.log
+.DS_Store
