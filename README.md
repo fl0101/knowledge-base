@@ -30,7 +30,7 @@ Uma aplicação web minimalista, leve e segura desenvolvida para gerenciamento p
 
 1. **Clone o repositório:**
    ```bash
-   git clone [https://github.com/seu-usuario/knowledge-base.git](https://github.com/seu-usuario/knowledge-base.git)
+   git clone https://github.com/seu-usuario/knowledge-base.git
    cd knowledge-base
 
 2. **Instale as dependências:**
@@ -41,7 +41,7 @@ Uma aplicação web minimalista, leve e segura desenvolvida para gerenciamento p
    Crie um arquivo .env.local na raiz do projeto com suas chaves do Supabase:
 
    ```bash
-   NEXT_PUBLIC_SUPABASE_URL=[https://seu-projeto.supabase.co](https://seu-projeto.supabase.co)
+   NEXT_PUBLIC_SUPABASE_URL=https://seu-projeto.supabase.co
    NEXT_PUBLIC_SUPABASE_ANON_KEY=sua-chave-anonima
 
 4. **Inicie o servidor de desenvolvimento:**
@@ -51,4 +51,5 @@ Uma aplicação web minimalista, leve e segura desenvolvida para gerenciamento p
 Acesse http://localhost:3000 no seu navegador.
 
 📄 Licença
+
 Este projeto está sob a licença MIT.
