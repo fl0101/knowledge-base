@@ -101,7 +101,7 @@ export default function Home() {
   const currentSubfolders = folders.filter((f) => f.parent_id === currentFolderId);
 
   return (
-    <div className="flex flex-col h-screen bg-background">
+    <div className="flex flex-col h-screen bg-[#dabdf2]">
       <Header
         toggleSidebar={() => setSidebarOpen(!sidebarOpen)}
         onOpenCreateModal={handleOpenCreateModal}
