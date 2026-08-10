@@ -49,7 +49,7 @@ export default function TextNoteEditor({ note, onBack, onSave }) {
           value={content}
           onChange={(e) => setContent(e.target.value)}
           placeholder="Comece a escrever sua nota..."
-          className="flex-1 w-full bg-transparent border-none focus:outline-none resize-none notebook-lines text-black text-base"
+          className="flex-1 w-full bg-transparent border-none focus:outline-none resize-none text-black text-base"
         />
       </div>
     </motion.div>
